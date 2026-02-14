@@ -10,6 +10,8 @@
 #include <math.h>
 #include <string.h>
 
+// how to run. make, then ./my_sum n m input_file output_file, n is array size m is inputted number of processes.
+
 // Error handling function
 void errormsg(char *msg) {
     perror(msg);
